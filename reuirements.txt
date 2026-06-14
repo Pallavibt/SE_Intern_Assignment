@@ -1,0 +1,2 @@
+# No extenal dependencies required
+Python>=3.9
